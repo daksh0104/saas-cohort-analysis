@@ -29,7 +29,7 @@ Simulated dataset loaded into MySQL: **3,000 users**, **3,340 subscriptions**, *
 ![Cohort Retention Heatmap](screenshots/page2_cohort_heatmap.png)
 
 ### Churn & Activation Drivers
-![Churn & Activation Drivers](screenshots/page3_churn_drivers.png)
+![Churn & Activation Drivers](screenshots/page3_churn_driver.png)
 
 ### Excel Cohort Summary
 ![Excel Cohort Heatmap](screenshots/excel_cohort_heatmap.png)
